@@ -7,11 +7,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=800&lines=Data+Engineer+%F0%9F%93%8A;Building+Scalable+ETL+Pipelines+%E2%9A%99%EF%B8%8F;Turning+Raw+Data+Into+Business+Impact+%F0%9F%9A%80;AWS+%7C+Spark+%7C+Airflow+%7C+SQL+%7C+Python" />
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Trimulia02/Trimulia02/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Trimulia02/Trimulia02/output/pacman-contribution-graph.svg">
-  <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/Trimulia02/Trimulia02/output/pacman-contribution-graph.svg">
-</picture>
+
 ---
 
 ## 👋 Hey, I'm Prashant
@@ -51,8 +47,24 @@ I build systems that teams can trust.
 </p>
 
 ---
+
+## 📌 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Reach](https://github.com/prashantkumar-12/Reach) | ETL pipeline and star-schema dimensional model | Python · SQLite |
+| [cloud-build-and-release](https://github.com/prashantkumar-12/cloud-build-and-release) | End-to-end CI/CD on AWS: build, test, containerize, deploy | AWS · Docker · GitHub Actions |
+| [DataPipeline](https://github.com/prashantkumar-12/DataPipeline) | Data ingestion and transformation pipeline | Python |
+| [til](https://github.com/prashantkumar-12/til) | Daily "Today I Learned" notes on data engineering, SQL, AWS | Markdown |
+
+---
+
 ## 📊 GitHub Activity
-<img src="https://raw.githubusercontent.com/prashantkumar-12/prashantkumar-12/master/github-snake.svg" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prashantkumar-12/prashantkumar-12/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/prashantkumar-12/prashantkumar-12/output/github-snake.svg">
+</picture>
 
 ---
 

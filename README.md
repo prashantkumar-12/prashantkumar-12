@@ -18,6 +18,9 @@ I design pipelines that don’t break at scale.
 I optimize warehouses that don’t choke on growth.  
 I build systems that teams can trust.
 
+At work I'm usually the one asking *"okay, but is this number actually right?"* before it hits a dashboard.  
+After work I tinker with Rust, local LLMs and small tools that save me five minutes a day.
+
 ---
 
 ## 🚀 What I Actually Do
@@ -29,21 +32,27 @@ I build systems that teams can trust.
 - 🏗 Model & optimize **Amazon Redshift** warehouses
 - 🧪 Implement data validation & monitoring in production
 
+### 🔥 Lately I've learned (the hard way)
+
+- 🧾 **A load isn't done until you can reconcile it.** Batch control first, dashboards later.
+- 🚨 **An alert that fires every day is just noise.** Alert on what's actually broken, and on what's quietly missing at month-end.
+- 🧹 **Deleting a pipeline is harder than building one.** DAGs, schemas, datashares and grants all have to go, in the right order, with a way back.
+- 🪣 **Staging data with no owner never stops growing.** Put a retention rule on it, or one day you'll find terabytes.
+- 🏗 **Click-ops doesn't scale.** Cross-account access belongs in AWS CDK, not in someone's console history.
+- 🦀 **If the team keeps asking the same question, build the tool.** That's how a Rust + Tauri search app across all our repos started.
+
 ---
 
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws" height="45"/>
-  <img src="https://skillicons.dev/icons?i=python" height="45"/>
-  <img src="https://skillicons.dev/icons?i=postgres" height="45"/>
-  <img src="https://skillicons.dev/icons?i=linux" height="45"/>
-  <img src="https://skillicons.dev/icons?i=git" height="45"/>
-  <img src="https://skillicons.dev/icons?i=github" height="45"/>
+  <img src="https://skillicons.dev/icons?i=aws,python,postgres,sqlite,docker,githubactions,rust,react,tauri,linux,git,github" height="45"/>
 </p>
 
 <p align="center">
-  ☁️ AWS • 🐍 Python • 🗄 SQL • 🔥 Spark • ⏱ Airflow • 🧱 Redshift
+  ☁️ AWS • 🧱 Redshift • ⏱ Airflow (MWAA) • 🪣 S3 • 🏗 AWS CDK • 🔁 Liquibase<br/>
+  🐍 Python • 🗄 SQL • 🔥 Spark • 📐 Dimensional Modelling • 🐳 Docker • ⚙️ GitHub Actions<br/>
+  🦀 Rust • ⚛️ React • 🖥 Tauri • 🔎 SQLite FTS
 </p>
 
 ---

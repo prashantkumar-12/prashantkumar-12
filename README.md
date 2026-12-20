@@ -59,12 +59,18 @@ After work I tinker with Rust, local LLMs and small tools that save me five minu
 
 ## 📌 Featured Projects
 
+### 🔎 [TRACE](https://github.com/prashantkumar-12/Trace)
+
+A local-first desktop app that answers *"has someone already dealt with something like this?"* Type a ticket ID, table or pipeline name and it pulls together the related past tickets, code changes and pipeline runs. Runs fully on your machine, nothing uploaded.
+
+`Rust` · `Tauri 2` · `React` · `TypeScript` · `SQLite FTS5`
+
+<a href="https://github.com/prashantkumar-12/Trace"><img src="https://raw.githubusercontent.com/prashantkumar-12/Trace/main/docs/screenshots/search.png" width="700" alt="TRACE search screen"/></a>
+
 | Project | What it does | Stack |
 |---|---|---|
-| [Reach](https://github.com/prashantkumar-12/Reach) | ETL pipeline and star-schema dimensional model | Python · SQLite |
-| [cloud-build-and-release](https://github.com/prashantkumar-12/cloud-build-and-release) | End-to-end CI/CD on AWS: build, test, containerize, deploy | AWS · Docker · GitHub Actions |
-| [DataPipeline](https://github.com/prashantkumar-12/DataPipeline) | Data ingestion and transformation pipeline | Python |
-| [til](https://github.com/prashantkumar-12/til) | Daily "Today I Learned" notes on data engineering, SQL, AWS | Markdown |
+| [Retail Star Schema ETL](https://github.com/prashantkumar-12/Reach) | Flattens nested JSON orders and CSV extracts into a Kimball star schema, queryable in SQLite | Python · pandas · SQLite |
+| [til](https://github.com/prashantkumar-12/til) | Daily "Today I Learned" notes on data engineering, SQL and AWS | Markdown |
 
 ---
 
@@ -91,20 +97,3 @@ After work I tinker with Rust, local LLMs and small tools that save me five minu
   </a>
 </p>
 
----
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" />
-  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="150" />
-</div>
-
-</p>
-<p align="center">
-Made with ❤️ by Prashant
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=footer"/>
-</div>

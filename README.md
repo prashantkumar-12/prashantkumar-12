@@ -61,7 +61,7 @@ After work I tinker with Rust, local LLMs and small tools that save me five minu
 
 ### 🔎 [TRACE](https://github.com/prashantkumar-12/Trace)
 
-A local-first desktop app that answers *"has someone already dealt with something like this?"* Type a ticket ID, table or pipeline name and it pulls together the related past tickets, code changes and pipeline runs. Runs fully on your machine, nothing uploaded.
+A local first desktop app that answers *"has someone already dealt with something like this?"* Type a ticket ID, table or pipeline name and it pulls together the related past tickets, code changes and pipeline runs. Runs fully on your machine, nothing uploaded.
 
 `Rust` · `Tauri 2` · `React` · `TypeScript` · `SQLite FTS5`
 

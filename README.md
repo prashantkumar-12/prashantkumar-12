@@ -69,7 +69,7 @@ A local-first desktop app that answers *"has someone already dealt with somethin
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Retail Star Schema ETL](https://github.com/prashantkumar-12/Reach) | Flattens nested JSON orders and CSV extracts into a Kimball star schema, queryable in SQLite | Python · pandas · SQLite |
+| [Retail Star Schema ETL](https://github.com/prashantkumar-12/retail-star-schema-etl) | Flattens nested JSON orders and CSV extracts into a Kimball star schema, queryable in SQLite | Python · pandas · SQLite |
 | [til](https://github.com/prashantkumar-12/til) | Daily "Today I Learned" notes on data engineering, SQL and AWS | Markdown |
 
 ---
